@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f4ec">
+    <title>Ses Bahçesi — Melodik Adım Dizici</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="sequencer.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="app">
+      <header class="intro">
+        <p class="eyebrow"><span aria-hidden="true">✳</span> KÜÇÜK BİR SES ATÖLYESİ</p>
+        <h1>Ses Bahçesi</h1>
+        <p class="description">Adımlara notalar ekle, kendi küçük melodini büyüt.</p>
+      </header>
+
+      <section class="workspace" aria-labelledby="pattern-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">MELODİNİ DÜZENLE</p>
+            <h2 id="pattern-title">Beş notalı dizi</h2>
+          </div>
+          <span class="step-count">8 ADIM <span aria-hidden="true">·</span> 5 NOTA</span>
+        </div>
+
+        <p id="grid-help" class="grid-help">Bir hücreye dokunarak notayı aç veya kapat. Aynı adımda birden fazla nota çalabilir.</p>
+        <div class="grid-scroll" tabindex="0" aria-label="Nota dizisi tablosu; dar ekranlarda yatay kaydırılabilir">
+          <table id="sequencer-grid" aria-describedby="grid-help">
+            <caption class="visually-hidden">Sekiz adım ve beş notadan oluşan melodik dizi</caption>
+          </table>
+        </div>
+
+        <div class="controls" aria-label="Çalma kontrolleri">
+          <button id="play-button" class="play-button" type="button" aria-pressed="false">
+            <span class="play-icon" aria-hidden="true">▶</span>
+            <span>Başlat</span>
+          </button>
+          <div class="sliders">
+            <label class="slider-control" for="tempo">
+              <span class="slider-heading">Tempo <output id="tempo-value" for="tempo">96 BPM</output></span>
+              <input id="tempo" type="range" min="60" max="180" step="1" value="96" aria-label="Tempo, dakikadaki vuruş sayısı">
+            </label>
+            <label class="slider-control" for="volume">
+              <span class="slider-heading">Ses <output id="volume-value" for="volume">% 45</output></span>
+              <input id="volume" type="range" min="0" max="100" step="1" value="45" aria-label="Ses düzeyi">
+            </label>
+          </div>
+          <div class="pattern-actions">
+            <button id="randomize-button" class="quiet-button" type="button">✳ <span>Rastgele</span></button>
+            <button id="clear-button" class="quiet-button" type="button">⌫ <span>Temizle</span></button>
+          </div>
+        </div>
+        <p id="status" class="status" role="status" aria-live="polite">Hazır olduğunda Başlat’a dokun.</p>
+      </section>
+
+      <footer>
+        <span>Yavaşça dene, güzel sesler bul.</span>
+        <span class="footer-mark" aria-hidden="true">✿</span>
+      </footer>
+    </main>
+  </body>
+</html>

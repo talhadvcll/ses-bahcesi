@@ -2,6 +2,8 @@
 
 Tarayıcıda çalışan, adım adım melodiler üreten küçük bir Web Audio deneyimi. Nota hücrelerini seçerek kendi döngünü kur; sesler yalnızca cihazında, tarayıcı içinde üretilir.
 
+![Ses Bahçesi uygulama ekranı](screenshot.png)
+
 ## Özellikler
 
 - Beş notalı pentatonik dizi üzerinde sekiz adımlı melodi düzenleme
